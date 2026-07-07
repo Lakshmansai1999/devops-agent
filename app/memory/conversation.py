@@ -1,0 +1,21 @@
+class ConversationMemory:
+    def __init__(self):
+        self.messages = []
+
+    def add_user_message(self, message: str):
+        self.messages.append({
+            "role": "user",
+            "content": message
+        })
+
+    def add_assistant_message(self, message: str):
+        self.messages.append({
+            "role": "model",
+            "content": message
+        })
+
+    def get_messages(self):
+        return self.messages
+
+    def clear(self):
+        self.messages = []
